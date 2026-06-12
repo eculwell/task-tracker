@@ -18,7 +18,7 @@ export default function RootLayout({
           <span className="font-semibold text-lg">Task Tracker</span>
           <nav className="flex gap-4 text-sm">
             <Link href="/" className="hover:underline">Home</Link>
-            <Link href="/tasks" className="hover:underline">Tasks</Link>
+            <Link href="/tasks" className="hover:underline">Tasks<span className="text-xs text-gray-400">(4)</span></Link>
           </nav>
         </header>
         <main className="p-6">{children}</main>
